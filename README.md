@@ -1,5 +1,5 @@
 # HornCAD
-HornCAD is a new horn simulation tool, offering fast 1D and mode matching models for accurate response and directivity simulations.
+HornCAD™ is a new horn simulation tool, offering fast 1D and mode matching models for accurate response and directivity simulations.
 
 The releases are found [here](https://github.com/HornCAD/Release/releases/latest)
 
